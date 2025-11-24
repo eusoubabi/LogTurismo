@@ -1,0 +1,38 @@
+# Compiled classes and build outputs
+bin/
+**/*.class
+
+# IDE project files (local)
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# Build artifacts
+*.jar
+*.war
+*.ear
+*.zip
+target/
+
+# Logs and temporary
+build_errors.txt
+*.log
+*.tmp
+*.temp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code workspace
+.vscode/
+
+# Manifest / packager temp
+manifest.txt
+
+# Optional: ignore README docs if you don't want them in repo
+# README/
+
